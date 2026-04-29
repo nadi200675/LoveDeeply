@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>The Relationship Truth Nobody Talks About | LoveDeeplty</title>
+<meta name="description" content="67% of couples never fix this one silent problem. A relationship writer shares what she discovered — and the free guide that changed everything."/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=DM+Sans:wght@300;400;500&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet"/>
+<style>
+:root{
+  --ink:#1C1917;--ink-mid:#44403C;--ink-light:#78716C;
+  --paper:#FAF8F5;--paper-mid:#F0EDE8;--rule:#E2DDD8;
+  --rose:#9B3A3A;--rose-pale:#F7EFEF;
+  --gold:#B8943A;--gold-pale:#FBF5E6;
+  --cream:#FFFDF9;--white:#FFFFFF;
+  --serif:'Cormorant Garamond',Georgia,serif;
+  --display:'DM Serif Display',Georgia,serif;
+  --sans:'DM Sans',system-ui,sans-serif;
+  --max:680px;--gap:clamp(1.4rem,5vw,2.8rem);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{font-family:var(--sans);background:var(--paper);color:var(--ink);
+  overflow-x:hidden;-webkit-font-smoothing:antialiased;}
+body::after{content:'';position:fixed;inset:0;
+  background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+  pointer-events:none;z-index:9999;opacity:.45;}
+
+/* PROGRESS */
+.prog{position:fixed;top:0;left:0;height:2px;background:var(--rose);
+  width:0%;z-index:300;transition:width .1s linear;}
+
+/* MASTHEAD */
+.masthead{border-bottom:1px solid var(--rule);padding:16px var(--gap);
+  display:flex;align-items:center;justify-content:space-between;
+  background:var(--cream);position:sticky;top:0;z-index:200;}
+.mast-logo{font-family:var(--display);font-size:19px;color:var(--ink);}
+.mast-logo span{color:var(--rose);}
+.mast-tag{font-size:10px;font-weight:500;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--ink-light);}
+.mast-cta{font-size:11px;font-weight:500;color:var(--rose);
+  text-decoration:none;letter-spacing:.04em;
+  border-bottom:1px solid var(--rose);padding-bottom:1px;transition:opacity .2s;}
+.mast-cta:hover{opacity:.65;}
+
+/* CATEGORY */
+.cat-bar{max-width:var(--max);margin:0 auto;
+  padding:26px var(--gap) 0;display:flex;align-items:center;gap:12px;}
+.cat-line{flex:1;height:1px;background:var(--rule);}
+.cat-lbl{font-size:10px;font-weight:500;letter-spacing:.15em;
+  text-transform:uppercase;color:var(--ink-light);white-space:nowrap;}
+
+/* HERO */
+.hero{max-width:var(--max);margin:0 auto;
+  padding:22px var(--gap) 0;text-align:center;}
+.kicker{font-size:11px;font-weight:500;letter-spacing:.13em;
+  text-transform:uppercase;color:var(--rose);margin-bottom:14px;
+  display:block;opacity:0;animation:fadeUp .6s .1s ease forwards;}
+.headline{font-family:var(--display);
+  font-size:clamp(32px,6vw,56px);line-height:1.08;
+  color:var(--ink);margin-bottom:16px;letter-spacing:-.02em;
+  opacity:0;animation:fadeUp .7s .2s ease forwards;}
+.headline em{font-style:italic;color:var(--rose);}
+.deck{font-family:var(--serif);font-size:clamp(16px,2.4vw,20px);
+  line-height:1.68;color:var(--ink-mid);max-width:500px;
+  margin:0 auto 24px;font-weight:300;
+  opacity:0;animation:fadeUp .8s .3s ease forwards;}
+
+/* BYLINE */
+.byline{display:flex;align-items:center;justify-content:center;
+  gap:11px;margin-bottom:26px;
+  opacity:0;animation:fadeUp .8s .4s ease forwards;}
+.b-avatar{width:42px;height:42px;border-radius:50%;
+  background:var(--paper-mid);border:1px solid var(--rule);
+  display:grid;place-items:center;font-size:19px;flex-shrink:0;}
+.b-name{font-size:13px;font-weight:500;color:var(--ink);display:block;}
+.b-meta{font-size:11px;color:var(--ink-light);display:block;margin-top:1px;}
+
+/* HERO IMAGE */
+.hero-img-wrap{max-width:var(--max);margin:0 auto;
+  padding:0 var(--gap);opacity:0;animation:fadeUp .9s .5s ease forwards;}
+.hero-img{width:100%;aspect-ratio:16/9;background:var(--paper-mid);
+  border:1px solid var(--rule);display:flex;flex-direction:column;
+  align-items:center;justify-content:center;gap:8px;position:relative;}
+.hero-img::before{content:'';position:absolute;inset:0;
+  background:linear-gradient(135deg,rgba(155,58,58,.05),rgba(184,148,58,.04));}
+.hero-img-icon{font-size:30px;opacity:.3;}
+.hero-img-lbl{font-size:11px;color:var(--ink-light);
+  letter-spacing:.07em;text-transform:uppercase;}
+.img-caption{font-family:var(--serif);font-style:italic;
+  font-size:13px;color:var(--ink-light);text-align:center;
+  margin-top:9px;padding:0 var(--gap);
+  max-width:var(--max);margin-left:auto;margin-right:auto;}
+
+/* BIG STAT */
+.stat-pull{max-width:var(--max);margin:50px auto;padding:0 var(--gap);}
+.stat-inner{border-top:3px solid var(--ink);border-bottom:3px solid var(--ink);
+  padding:26px 0;text-align:center;position:relative;}
+.stat-inner::before{content:'';position:absolute;top:6px;left:0;right:0;
+  height:1px;background:var(--ink);opacity:.12;}
+.stat-inner::after{content:'';position:absolute;bottom:6px;left:0;right:0;
+  height:1px;background:var(--ink);opacity:.12;}
+.stat-num{font-family:var(--display);
+  font-size:clamp(54px,13vw,96px);line-height:1;
+  color:var(--rose);letter-spacing:-.03em;display:block;}
+.stat-txt{font-family:var(--serif);font-size:clamp(17px,2.8vw,23px);
+  line-height:1.45;color:var(--ink);margin-top:8px;}
+.stat-src{font-size:10px;color:var(--ink-light);letter-spacing:.06em;
+  text-transform:uppercase;margin-top:9px;display:block;}
+
+/* ARTICLE */
+.article{max-width:var(--max);margin:0 auto;padding:0 var(--gap);}
+.article p{font-family:var(--serif);
+  font-size:clamp(17px,2.2vw,20px);line-height:1.78;
+  color:var(--ink-mid);margin-bottom:1.4em;font-weight:300;}
+.article p:first-child::first-letter{
+  font-family:var(--display);font-size:4.2em;line-height:.82;
+  float:left;margin-right:.08em;margin-top:.05em;color:var(--rose);}
+.article p strong{font-weight:500;color:var(--ink);
+  font-family:var(--sans);font-size:.87em;}
+.article p em{font-style:italic;color:var(--ink);}
+.article h2{font-family:var(--display);
+  font-size:clamp(22px,4vw,31px);color:var(--ink);
+  margin:2.4em 0 .6em;letter-spacing:-.02em;line-height:1.2;}
+.article h2 em{color:var(--rose);font-style:italic;}
+
+/* PULL QUOTE */
+.pull-quote{border-left:3px solid var(--rose);
+  padding:4px 0 4px 22px;margin:2em 0;}
+.pull-quote p{font-family:var(--display) !important;
+  font-style:italic !important;
+  font-size:clamp(19px,3.4vw,26px) !important;
+  line-height:1.42 !important;color:var(--ink) !important;
+  margin-bottom:0 !important;}
+.pull-quote p::first-letter{font-size:1em !important;
+  float:none !important;margin:0 !important;color:var(--ink) !important;}
+
+/* RULE */
+.s-rule{display:flex;align-items:center;gap:12px;margin:2.2em 0;}
+.s-rule span{font-size:13px;color:var(--ink-light);}
+.s-rule::before,.s-rule::after{content:'';flex:1;height:1px;background:var(--rule);}
+
+/* STAT CHIP */
+.chip{display:inline-block;background:var(--rose-pale);color:var(--rose);
+  font-family:var(--sans);font-size:12px;font-weight:500;
+  padding:2px 9px;border-radius:2px;vertical-align:middle;}
+
+/* CHECK BOX */
+.check-box{background:var(--paper-mid);border:1px solid var(--rule);
+  padding:22px 24px;margin:2em 0;}
+.cb-title{font-size:10px;font-weight:500;letter-spacing:.13em;
+  text-transform:uppercase;color:var(--ink-light);margin-bottom:13px;}
+.cb-list{list-style:none;display:flex;flex-direction:column;gap:10px;}
+.cb-list li{font-family:var(--serif);font-size:17px;
+  color:var(--ink-mid);display:flex;gap:11px;
+  align-items:flex-start;line-height:1.5;}
+.cb-list li::before{content:'✓';color:var(--rose);
+  font-family:var(--sans);font-weight:500;flex-shrink:0;margin-top:1px;}
+
+/* MID STAT */
+.mid-stat{max-width:var(--max);margin:0 auto 46px;padding:0 var(--gap);}
+.mid-stat-inner{background:var(--gold-pale);border-left:4px solid var(--gold);
+  padding:18px 22px;}
+.mid-stat-inner p{font-family:var(--serif) !important;
+  font-size:clamp(15px,2.3vw,18px) !important;
+  line-height:1.65 !important;color:var(--ink-mid) !important;
+  margin-bottom:0 !important;}
+.mid-stat-inner p::first-letter{font-size:1em !important;
+  float:none !important;margin:0 !important;color:var(--ink-mid) !important;}
+.mid-stat-inner strong{font-family:var(--sans) !important;
+  font-size:.86em !important;color:var(--ink) !important;font-weight:500 !important;}
+
+/* BOOK REVEAL */
+.book-reveal{max-width:var(--max);margin:50px auto;padding:0 var(--gap);}
+.br-inner{background:var(--cream);border:1px solid var(--rule);
+  box-shadow:0 22px 60px rgba(28,25,23,.10);overflow:hidden;}
+.br-top{background:var(--ink);padding:16px 26px;
+  display:flex;align-items:center;gap:10px;}
+.br-top-lbl{font-size:10px;font-weight:500;letter-spacing:.13em;
+  text-transform:uppercase;color:rgba(255,255,255,.5);}
+.br-top-badge{margin-left:auto;background:var(--rose);color:var(--white);
+  font-size:10px;font-weight:500;letter-spacing:.07em;
+  text-transform:uppercase;padding:4px 11px;border-radius:2px;}
+.br-body{padding:26px;display:flex;gap:22px;align-items:flex-start;}
+.br-cover{flex-shrink:0;width:128px;
+  box-shadow:5px 8px 22px rgba(28,25,23,.22);
+  border-radius:3px;overflow:hidden;}
+.br-cover img{display:block;width:100%;height:auto;}
+.br-text h3{font-family:var(--display);
+  font-size:clamp(17px,2.8vw,23px);line-height:1.22;
+  color:var(--ink);margin-bottom:6px;letter-spacing:-.01em;}
+.br-text h3 em{color:var(--rose);font-style:italic;}
+.br-text p{font-family:var(--sans);font-size:13px;
+  color:var(--ink-light);line-height:1.6;margin-bottom:14px;}
+.price-row{display:flex;align-items:center;gap:12px;
+  margin-bottom:16px;flex-wrap:wrap;}
+.was{font-family:var(--sans);font-size:21px;font-weight:300;
+  color:var(--ink-light);text-decoration:line-through;
+  text-decoration-color:var(--rose);text-decoration-thickness:2px;}
+.now{font-family:var(--display);font-size:29px;
+  color:#27AE60;letter-spacing:-.02em;}
+.save{background:#27AE60;color:var(--white);
+  font-family:var(--sans);font-size:10px;font-weight:500;
+  letter-spacing:.07em;text-transform:uppercase;
+  padding:4px 9px;border-radius:2px;}
+.bridge-btn{display:block;width:100%;background:var(--rose);
+  color:var(--white) !important;font-family:var(--sans);
+  font-size:14px;font-weight:500;letter-spacing:.04em;
+  text-align:center;padding:15px 22px;border:none;
+  text-decoration:none;cursor:pointer;
+  transition:background .2s,transform .15s;
+  position:relative;overflow:hidden;}
+.bridge-btn::after{content:'';position:absolute;
+  top:0;left:-100%;width:55%;height:100%;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.13),transparent);
+  animation:shimmer 2.6s ease-in-out infinite;}
+@keyframes shimmer{0%{left:-100%;}100%{left:210%;}}
+.bridge-btn:hover{background:#7A2D2D;transform:translateY(-1px);}
+.bridge-btn:active{transform:translateY(0);}
+.btn-sub{font-size:11px;color:var(--ink-light);text-align:center;
+  margin-top:9px;display:flex;align-items:center;
+  justify-content:center;gap:5px;}
+
+/* AUTHOR */
+.author-card{max-width:var(--max);margin:0 auto 50px;padding:0 var(--gap);}
+.ac-inner{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);
+  padding:22px 0;display:flex;gap:18px;align-items:flex-start;}
+.ac-avatar{width:62px;height:62px;border-radius:50%;
+  background:var(--paper-mid);border:1px solid var(--rule);
+  display:grid;place-items:center;font-size:26px;flex-shrink:0;}
+.ac-lbl{font-size:10px;font-weight:500;letter-spacing:.11em;
+  text-transform:uppercase;color:var(--ink-light);
+  margin-bottom:4px;display:block;}
+.ac-name{font-family:var(--display);font-size:19px;
+  color:var(--ink);display:block;margin-bottom:5px;}
+.ac-desc{font-size:13px;color:var(--ink-light);line-height:1.6;}
+
+/* BOTTOM CTA */
+.bottom-cta{background:var(--ink);padding:50px var(--gap);text-align:center;}
+.bc-eyebrow{font-size:10px;font-weight:500;letter-spacing:.15em;
+  text-transform:uppercase;color:rgba(255,255,255,.35);
+  margin-bottom:13px;display:block;}
+.bottom-cta h2{font-family:var(--display);font-style:italic;
+  font-size:clamp(25px,5vw,42px);color:var(--white);
+  line-height:1.15;margin-bottom:14px;letter-spacing:-.02em;
+  max-width:480px;margin-left:auto;margin-right:auto;}
+.bottom-cta p{font-family:var(--serif);font-size:17px;
+  color:rgba(255,255,255,.55);line-height:1.6;
+  max-width:400px;margin:0 auto 26px;font-weight:300;}
+.bottom-btn{display:inline-block;background:var(--rose);
+  color:var(--white) !important;font-family:var(--sans);
+  font-size:13px;font-weight:500;letter-spacing:.06em;
+  text-transform:uppercase;padding:15px 38px;
+  text-decoration:none;transition:background .2s,transform .15s;
+  position:relative;overflow:hidden;}
+.bottom-btn::after{content:'';position:absolute;
+  top:0;left:-100%;width:55%;height:100%;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.1),transparent);
+  animation:shimmer 2.8s ease-in-out infinite;}
+.bottom-btn:hover{background:#7A2D2D;transform:translateY(-1px);}
+.bc-sub{font-size:11px;color:rgba(255,255,255,.3);
+  margin-top:11px;display:flex;align-items:center;
+  justify-content:center;gap:7px;}
+.bc-sub span{opacity:.7;}
+
+footer{border-top:1px solid rgba(255,255,255,.06);
+  background:var(--ink);padding:18px var(--gap);text-align:center;}
+footer p{font-size:11px;color:rgba(255,255,255,.22);line-height:1.8;}
+footer a{color:rgba(255,255,255,.18);text-decoration:none;}
+
+/* SCROLL REVEAL */
+.reveal{opacity:0;transform:translateY(20px);
+  transition:opacity .7s ease,transform .7s ease;}
+.reveal.visible{opacity:1;transform:translateY(0);}
+
+@keyframes fadeUp{
+  from{opacity:0;transform:translateY(16px);}
+  to{opacity:1;transform:translateY(0);}
+}
+
+/* MOBILE */
+@media(max-width:560px){
+  .mast-tag{display:none;}
+  .br-body{flex-direction:column;align-items:center;text-align:center;}
+  .br-cover{width:116px;}
+  .price-row{justify-content:center;}
+  .ac-inner{flex-direction:column;align-items:center;text-align:center;}
+  .pull-quote{padding-left:14px;}
+}
+@media(max-width:380px){
+  .headline{font-size:28px;}
+  .mast-cta{display:none;}
+}
+</style>
+</head>
+<body>
+
+<div class="prog" id="prog"></div>
+
+<!-- MASTHEAD -->
+<header class="masthead">
+  <div class="mast-logo">Love<span>Deeply</span></div>
+  <div class="mast-tag">Relationships · Wellness · Connection</div>
+  <a href="YOUR_LOCKER_PAGE_URL_HERE" class="mast-cta">Get the Free Guide →</a>
+</header>
+
+<!-- CATEGORY BAR -->
+<div class="cat-bar">
+  <div class="cat-line"></div>
+  <div class="cat-lbl">Relationship Advice</div>
+  <div class="cat-line"></div>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <span class="kicker">Something I read on a Sunday morning that stayed with me all week</span>
+  <h1 class="headline">
+    67% of Couples Are Stuck<br/>in the <em>Same Fight.</em><br/>Mine Was Too.
+  </h1>
+  <p class="deck">
+    I stumbled on a statistic that made me put my phone down and just sit with it for a while. 
+    Then I found a free guide that finally helped me understand why — and what to actually do about it.
+  </p>
+  <div class="byline">
+    <div class="b-avatar" style="overflow:hidden;padding:0;">
+      <img src="https://i.imgur.com/vI6KDdJ.png" alt="Claire Whitmore" style="width:100%;height:100%;object-fit:cover;border-radius:50%;"/>
+    </div>
+    <div>
+      <span class="b-name">Claire Whitmore</span>
+      <span class="b-meta">Sharing something that genuinely helped me · 5 min read</span>
+    </div>
+  </div>
+</section>
+
+<!-- HERO IMAGE -->
+<div class="hero-img-wrap">
+  <div class="hero-img">
+    <img src="https://i.imgur.com/RnTUo29.png" alt="Claire Whitmore — relationship writer" style="width:100%;height:100%;object-fit:cover;display:block;"/>
+  </div>
+</div>
+<p class="img-caption"><em>Sometimes the hardest part of love is not having the words for what's wrong.</em></p>
+
+<!-- BIG STAT -->
+<div class="stat-pull reveal">
+  <div class="stat-inner">
+    <span class="stat-num">67%</span>
+    <span class="stat-txt">of couples are having the same argument<br/>on repeat — for years — without it ever getting better.</span>
+    <span class="stat-src">Gottman Institute · Relationship Research</span>
+  </div>
+</div>
+
+<!-- ARTICLE -->
+<article class="article">
+
+  <p class="reveal">
+    I was sitting with my coffee going cold beside me when I read that. 
+    And honestly? I had to put my phone down for a second. 
+    Because <strong>two thirds of couples</strong> — millions of people — are having the exact same fight, 
+    over and over, and it never really gets resolved. It just... resurfaces. 
+    And I sat there thinking, quietly and a little uncomfortably: that's us, isn't it.
+  </p>
+
+  <p class="reveal">
+    We had that fight. You probably know the one — it starts over something small 
+    (whose turn it was, a forgotten thing, a tone of voice that landed wrong) 
+    and somehow ends up somewhere much bigger and much more painful. 
+    And then you both go to bed having said things you didn't mean, 
+    still not having said the things you actually did.
+  </p>
+
+  <div class="pull-quote reveal">
+    <p>"Most couples aren't failing at love. They're failing at the skills nobody ever taught them."</p>
+  </div>
+
+  <h2 class="reveal">The Problem Isn't <em>Who</em> You Love.</h2>
+
+  <p class="reveal">
+    Here's what took me embarrassingly long to understand: the issue was never compatibility.
+    We weren't too different, or somehow wrong for each other. The issue was that we had both arrived
+    completely untrained. <span class="chip">Only 9% of people</span> report ever being taught
+    healthy communication skills before their first serious relationship. Nine percent.
+  </p>
+
+  <p class="reveal">
+    We learn to drive before we're allowed on the road. We study before we sit exams.
+    But we walk into the most complex emotional experience of our lives with almost no preparation at all.
+    And then we're surprised when it's hard.
+  </p>
+
+  <div class="s-rule reveal"><span>✦</span></div>
+
+  <h2 class="reveal">What the Research Actually Says</h2>
+
+  <p class="reveal">
+    Dr. John Gottman spent four decades studying couples — thousands of them. What he found was startling in
+    its simplicity: <strong>the difference between couples who thrive and those who slowly fall apart is not
+    how much they love each other. It's a handful of specific, learnable behaviours.</strong>
+  </p>
+
+  <p class="reveal">
+    The couples who made it weren't lucky. They weren't more compatible.
+    They had — knowingly or not — developed certain habits. The way they argued.
+    The way they repaired. The way they turned toward each other in small moments that felt insignificant but weren't.
+  </p>
+
+  <div class="check-box reveal">
+    <div class="cb-title">What thriving couples do differently</div>
+    <ul class="cb-list">
+      <li>They express needs directly — without criticism or contempt</li>
+      <li>They repair after conflict, quickly and genuinely</li>
+      <li>They stay curious about each other, even after years together</li>
+      <li>They make small, daily bids for connection — and respond to each other's</li>
+      <li>They fight about the problem — not each other's character</li>
+    </ul>
+  </div>
+
+  <p class="reveal">
+    None of that is magic. None of it requires a perfect person or a perfect relationship.
+    It requires awareness — and a little honest effort. The problem is most of us have never seen
+    these things modelled clearly, let alone been taught them.
+  </p>
+
+</article>
+
+<!-- MID STAT -->
+<div class="mid-stat reveal">
+  <div class="mid-stat-inner">
+    <p>
+      <strong>Research from the American Psychological Association found</strong> that couples wait
+      an average of six years before seeking help for relationship problems — six years of the same arguments,
+      the same distance, the same quiet erosion of something that was once very good.
+    </p>
+  </div>
+</div>
+
+<!-- ARTICLE CONTINUES -->
+<article class="article">
+
+  <h2 class="reveal">I Started Looking for <em>Real</em> Answers.</h2>
+
+  <p class="reveal">
+    I'm a writer. When something unsettles me, I research it. So I started reading properly —
+    not just saving Pinterest posts at midnight. Academic papers, therapy transcripts, books by Gottman,
+    Brené Brown, Sue Johnson. I brought things back to my own relationship and tested them,
+    awkwardly and imperfectly.
+  </p>
+
+  <p class="reveal">
+    What I wanted — what I kept wishing existed — was something that took all of this research seriously,
+    but spoke to me like a trusted friend rather than a textbook.
+  </p>
+
+  <div class="pull-quote reveal">
+    <p>"The guide I found didn't just explain the problem. It made me feel genuinely hopeful for the first time in months."</p>
+  </div>
+
+  <p class="reveal">
+    And then I found it. A free guide called <em>Why Good Relationships Feel Hard</em> — and I read it
+    in one sitting. Not because I had to. Because I couldn't stop. Because almost every page had a sentence
+    that made me feel, with quiet relief: <em>oh. So it's not just me.</em>
+  </p>
+
+</article>
+
+<!-- BOOK REVEAL CARD -->
+<div class="book-reveal reveal">
+  <div class="br-inner">
+    <div class="br-top">
+      <span class="br-top-lbl">The guide I kept telling my friends about</span>
+      <span class="br-top-badge">Free Download</span>
+    </div>
+    <div class="br-body">
+      <div class="br-cover">
+        <img src="https://i.imgur.com/ercN3p5.png" alt="Why Good Relationships Feel Hard — eBook Cover"/>
+      </div>
+      <div class="br-text">
+        <h3>Why Good Relationships <em>Feel Hard</em></h3>
+        <p>A no-nonsense guide to love, communication &amp; lasting connection — warm, honest, and written like a conversation with your wisest friend.</p>
+        <div class="price-row">
+          <span class="was">$27.00</span>
+          <span class="now">FREE</span>
+          <span class="save">You Save $27</span>
+        </div>
+        <a href="YOUR_LOCKER_PAGE_URL_HERE" class="bridge-btn">Yes — I Want My Free Copy →</a>
+        <p class="btn-sub">🔒 No email &nbsp;·&nbsp; Instant download &nbsp;·&nbsp; 60 seconds</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ARTICLE FINAL -->
+<article class="article">
+
+  <h2 class="reveal">What the Guide Actually Covers</h2>
+
+  <p class="reveal">
+    It's 60 pages — long enough to go deep, short enough to read in an evening.
+    It covers attachment styles in plain language. Communication — not generic advice, but the specific
+    patterns that predict whether a relationship survives or slowly unravels.
+    A chapter on building real emotional intimacy. A chapter on boundaries that reframes them completely.
+    And a chapter I didn't expect to need: <em>Is this relationship worth saving?</em> Honest. Clear. Without judgment.
+  </p>
+
+  <div class="check-box reveal">
+    <div class="cb-title">What you'll understand after reading</div>
+    <ul class="cb-list">
+      <li>Why your relationship feels hard — even when you love each other</li>
+      <li>Which attachment style you carry, and how it shapes everything</li>
+      <li>How to communicate without the same fight on repeat</li>
+      <li>How to rebuild closeness after something broke between you</li>
+      <li>What lasting love actually looks like, day to day</li>
+    </ul>
+  </div>
+
+  <p class="reveal">
+    I've recommended this to three friends in the last month. Two texted me the same night they started reading.
+    One said: <em>"Why did nobody tell me this ten years ago?"</em> That's the feeling.
+    It's free. One quick step. And if your relationship matters to you — I think it's worth your evening.
+  </p>
+
+</article>
+
+<!-- AUTHOR CARD -->
+<div class="author-card reveal">
+  <div class="ac-inner">
+    <div class="ac-avatar" style="overflow:hidden;padding:0;">
+      <img src="https://i.imgur.com/vI6KDdJ.png" alt="Claire Whitmore" style="width:100%;height:100%;object-fit:cover;border-radius:50%;"/>
+    </div>
+    <div>
+      <span class="ac-lbl">Written by</span>
+      <span class="ac-name">Claire Whitmore</span>
+      <p class="ac-desc">Claire writes about love, communication, and the messy, beautiful work of staying 
+      in a relationship. She's not a therapist — just someone who reads a lot, thinks deeply about this stuff, 
+      and shares what actually helps. Based in London. Probably drinking tea right now.</p>
+    </div>
+  </div>
+</div>
+
+<!-- BOTTOM CTA -->
+<section class="bottom-cta">
+  <span class="bc-eyebrow">It helped me. Maybe it'll help you too.</span>
+  <h2>Want to understand why love feels so hard sometimes?</h2>
+  <p>This free guide is warm, honest, and written like a conversation — not a textbook. I think you'll love it.</p>
+  <a href="YOUR_LOCKER_PAGE_URL_HERE" class="bottom-btn">Get My Free Copy Now</a>
+  <div class="bc-sub">
+    <span>🔒 Safe &amp; Free</span><span>·</span>
+    <span>Instant Download</span><span>·</span>
+    <span>No Email Required</span>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 LoveDeeplty.com · All Rights Reserved</p>
+  <p><a href="#">Privacy Policy</a> · <a href="#">Terms of Use</a> · <a href="#">Contact</a></p>
+</footer>
+
+<script>
+/* READING PROGRESS */
+window.addEventListener('scroll',function(){
+  var s=document.documentElement.scrollTop;
+  var t=document.documentElement.scrollHeight-document.documentElement.clientHeight;
+  document.getElementById('prog').style.width=(s/t*100)+'%';
+});
+
+/* SCROLL REVEAL */
+var obs=new IntersectionObserver(function(entries){
+  entries.forEach(function(e){
+    if(e.isIntersecting){e.target.classList.add('visible');obs.unobserve(e.target);}
+  });
+},{threshold:0.09,rootMargin:'0px 0px -36px 0px'});
+document.querySelectorAll('.reveal').forEach(function(el){obs.observe(el);});
+</script>
+</body>
+</html>
